@@ -1,0 +1,15 @@
+# Derived: safe to delete, rebuilt by the engine
+.engine/
+Memory/Context Packs/*
+!Memory/Context Packs/.gitkeep
+__pycache__/
+
+# Local recovery copies of overwritten documents: NOT derived, do not delete casually
+.snapshots/
+
+# Compiled output
+Exports/*
+!Exports/.gitkeep
+
+*.tmp
+.claude/settings.local.json
