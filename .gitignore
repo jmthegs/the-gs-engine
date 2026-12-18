@@ -1,5 +1,6 @@
 # Derived: safe to delete, rebuilt by the engine
 .engine/
+.legacy/
 Memory/Context Packs/*
 !Memory/Context Packs/.gitkeep
 __pycache__/

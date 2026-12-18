@@ -64,18 +64,9 @@ Another novel: `python Engine init --dest "D:/Books/Second" --title "…"` copie
 
 Tests: `python -m unittest discover -s Engine/tests -t Engine`. They use synthetic data in temporary folders.
 
-## Optional: write guard
+## Write guard
 
-The engine refuses to build a drafting pack for, or record prose against, an unapproved Logic Log, and `check` reports any violation. A hook can also block the write itself, protect the ledger, and ask you before an approved document is replaced wholesale. It is **not installed**. To enable it, put this in `.claude/settings.json`; the `permissions` block is separate and only stops Claude Code asking before each engine command.
-
-```json
-{
-  "permissions": { "allow": ["Bash(python Engine *)", "PowerShell(python Engine *)"] },
-  "hooks": { "PreToolUse": [ { "matcher": "Write|Edit", "hooks": [
-    { "type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/Engine\" guard", "timeout": 20 }
-  ] } ] }
-}
-```
+The engine refuses to build a drafting pack for, or record prose against, an unapproved Logic Log, and `check` reports any violation. A hook in `.claude/settings.json` adds a second layer when Claude writes or edits files: it blocks prose that has no approved Logic Log, protects the approval ledger, and asks you before an approved document is replaced wholesale. It does not see files changed by shell commands or in your editor. The same settings file lets `python Engine` commands run without a prompt each time. Delete the `hooks` or `permissions` block to turn either off.
 
 ## Measuring cost
 

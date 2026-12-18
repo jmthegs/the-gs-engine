@@ -64,10 +64,8 @@ class Builder:
             self.missing.append(f"character document for POV '{s['pov']}'")
         if pov and deep:
             self.doc(CRITICAL, f"POV foundations: {pov['name']}", pov["path"], True, PSYCHE)
-            names = [entity(self.P, c, "character") for c in s["cast"]]
-            rel = subtree(self.P.text(pov["path"]), "Relationships") or ""
-            rows = [l for l in rel.split("\n")
-                    if any(e and e["name"].split()[0].lower() in l.lower() for e in names)]
+            cast = {char_id(self.P, c) for c in s["cast"]}
+            rows = [l for cid, l in _relations(self.P, pov["path"]) if cid in cast]
             self.add(IMPORTANT, "POV relationships with this cast", f"{pov['path']}#Relationships",
                      "\n".join(rows))
         for c in s["cast"]:
@@ -177,6 +175,13 @@ class Builder:
         for p in proposals(self.P):
             if s["id"] in (p["source"], p["target"]):
                 self.warn.append(f"pending proposal {p['id']} ({p['title']}) is NOT canon")
+
+
+def _relations(P, path) -> list[tuple[str, str]]:
+    """Relationship lines ('- **Name** ...') with the character each one is about."""
+    body = subtree(P.text(path) or "", "Relationships") or ""
+    return [(char_id(P, m.group(1).rstrip(":")), m.group(0))
+            for m in re.finditer(r"^-\s+\*\*(.+?)\*\*.*$", body, re.M)]
 
 
 def _mentions(low: str, name: str) -> bool:
@@ -346,9 +351,9 @@ def _character_pack(b, who):
     st = states.fold(P, e["id"])
     if st:
         b.add(IMPORTANT, "Latest recorded state", entity(P, e["id"], "state")["path"], states.render(st))
-    rels = (subtree(P.text(e["path"]), "Relationships") or "").lower()
+    related = {cid for cid, _ in _relations(P, e["path"])}
     for c in entities(P, "character"):
-        if c["id"] != e["id"] and c["name"].split()[0].lower() in rels:
+        if c["id"] != e["id"] and c["id"] in related:
             b.doc(OPTIONAL, f"Related: {c['name']}", c["path"], False, ["Essentials", "Agenda"])
 
 

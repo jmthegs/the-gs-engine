@@ -336,6 +336,16 @@ class Retrieval(Base):
                              ("log-revise", "S04"), ("prose", "S04"), ("prose-revise", "S04"), ("audit", "S02")):
             self.assertTrue(context.render(self.P, context.build(self.P, task, target)))
 
+    def test_relationships_match_the_named_character_only(self):
+        rows = "- **Beta Test** — owes a desk\n- **The Testers** — Beta Test's rivals"
+        path = "Characters/Alpha Test.md"
+        text = self.P.text(path)
+        self.P.write(path, text[:text.index("## Relationships")] + "## Relationships\n\n" + rows)
+        indexing.refresh(self.P)
+        text = context.render(self.P, context.build(self.P, "log", "S04"))
+        self.assertIn("owes a desk", text)
+        self.assertNotIn("The Testers", text)
+
     def test_surgical_pack_points_at_the_passage(self):
         p = context.build(self.P, "surgical", "S04", match="the last line of batch")
         n = int(p["targets"][0].split("target line ")[1].split(":")[0])

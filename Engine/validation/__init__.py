@@ -126,7 +126,7 @@ def check_prose(P, sid: str) -> list[dict]:
         out.append(finding("error", where, f"first line must be '# {s['id']} — {s['title']}'"))
     labels = {b.lower() for b in BEATS} | {"movement", "scene structure"}
     names = {w for e in entities(P, "character") for n in [e["name"], *e["aliases"]]
-             for w in [n, n.split()[0]] if w}
+             for w in [n, n.split()[0]] if w and w.lower() not in ("the", "lord", "lady")}
     filt = re.compile(FILTERS.replace("{names}", "".join("|" + re.escape(n) for n in sorted(names))))
     avoid = [(a, g["term"]) for g in glossary(P) for a in g["avoid"] if a]
     first, filtered = [], []
