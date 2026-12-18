@@ -74,6 +74,12 @@ Pack tasks: `story`, `character`, `log`, `log-revise`, `prose`, `prose-revise`, 
 - Edit in place rather than rewriting. Do not echo file content into chat: report the path, what changed and what needs a decision.
 - No subagents, planning documents, repeated validation or open-ended revision loops. Report a structural problem you cannot resolve rather than retrying.
 
+## Scope first
+
+The author writes short requests; Claude narrows the scope. When a request's scope is open ("update related files", "check the preceding scenes", "fix this", a change without a named beat or scene), ask before reading any narrative file: one AskUserQuestion call, at most 4 multiple-choice questions, the narrowest sensible option first and marked (Recommended). Typical questions: which scene(s) and beat; how far to check (adjacent scenes only / named scenes / whole part); apply edits now or only list what is affected and stale; which mode (Fast / Standard). Skip the questions when the request already names its target and scope (e.g. "Write S14").
+
+The same applies to every clarification, not only scope: never end a reply with a written list of questions. Any question about content, detail or story choice goes into AskUserQuestion as options (the author can always pick "Other" to write their own), combined with any scope questions in the same call. Story options offered this way are proposals, not canon.
+
 ## State and staleness
 
 - Record state only from approved Logic Logs: concise entries, never reasoning. `knows` is fact; `believes` and `suspects` are subjective.
