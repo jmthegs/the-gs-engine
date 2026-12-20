@@ -19,11 +19,11 @@ A judgment she can trust, from the Tribunal, the Tree that made her, or the teac
 
 ## Misbelief
 
-<!-- Not stated in the source. To be settled with the author. -->
+"If I forgive myself, I am saying their deaths were acceptable. My guilt is the last thing I can still give them." To her, forgiving herself is abandoning them.
 
 ## Origin of the Misbelief
 
-Established wound, not yet tied to a stated misbelief: Eltain taught that undeads should influence from the background and let things play out. She followed him, and believes she paid the price when the Empire purged Vantile. She believes assassinating the entire Taronel leadership would have prevented it.
+Established wound; the moment she drew this conclusion is not yet settled. Eltain taught that undeads should influence from the background and let things play out. She followed him, and believes she paid the price when the Empire purged Vantile. She believes assassinating the entire Taronel leadership would have prevented it.
 
 ## Fear
 

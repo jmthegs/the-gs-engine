@@ -7,7 +7,7 @@ aliases: [Javiel Mavor]
 
 ## Essentials
 
-Third POV; a corruption arc. Commander of the holy war's ground forces, in his late twenties. Sinnika's only living descendant, four or five generations on, and last of the Mavorian Dynasty; she raised him in exile and they call each other mother and son. A devout Savothist who believes the prophecy is divine truth. He took the tithe hubs and broke Imperial control where others had failed. Calm, capable and without personal hatred for the people he has burnt.
+Third POV; a corruption arc. Commander of the holy war's ground forces, in his late twenties. Sinnika's only living descendant, four or five generations on, and last of the Mavorian Dynasty; she raised him in exile and they call each other mother and son. He leads the Savothists but has never believed the prophecy; what it makes possible matters more to him than whether it is true. Secret: he hides this even from Sinnika; it is revealed later. He took the tithe hubs and broke Imperial control where others had failed. Calm, capable and without personal hatred for the people he has burnt.
 
 ## Agenda
 
@@ -31,7 +31,7 @@ Established history: his family and the rest of the dynasty died in the Empire's
 
 ## Protective Behaviour
 
-When his faith is challenged he does not argue; he kneels and bows lower. He reads contrary evidence, even Sinnika's own confession, as a test of faith.
+His faith is a performance, even before Sinnika. What others see: when his faith is challenged he does not argue; he kneels and bows lower. He reads contrary evidence, even Sinnika's own confession, as a test of faith.
 
 ## Contradiction
 
@@ -78,6 +78,8 @@ Broad-shouldered and solid, a soldier's frame. Blond hair loose to the shoulders
 
 ## Open Questions
 
+- When and how his disbelief is revealed, and whether anyone learns it before Sinnika.
+- Relationships and Manner describe the faith he shows, not what he believes.
 - Confirm he is human. The metal sword suggests it, since an undead could not hold one under the red moon.
 - Whether he carries the Mavorian name; the image files call him Javiel Mavor.
 - What the sun and skull medallions and the sun banner stand for.

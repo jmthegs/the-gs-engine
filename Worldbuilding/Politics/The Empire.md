@@ -7,7 +7,7 @@ aliases: [House Quastia, Quastia, Taronel, Taronels, the Emperor, Narandis]
 
 ## Essentials
 
-Ruled from Mirathir by the Darbaric House Quastia, whose base is the Archduchy of Taronel; the Emperor is also Archduke. Called the Taronels. It needs rakrode and buys it from the Jiero with tithed human marrow. At war with Narandis, which declared independence, and with Savothry's kingdom; challenged in the east by House Winoros.
+Ruled from Mirathir by the Darbaric House Quastia, which rules the Archduchy of Taronel, the most powerful state in the Empire. The throne is elective, and the ruler of Taronel is almost always elected Emperor. Called the Taronels. It needs rakrode and buys it from the Jiero with tithed human marrow. At war with Narandis, which declared independence, and with Savothry's kingdom; challenged in the east by House Winoros.
 
 ## Detail
 
